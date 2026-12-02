@@ -40,24 +40,6 @@ retention, and segmenting customers by value.
 
 > These are hypotheses to test: the data shows patterns, not causes.
 
-##  Dataset
-
-Based on the [UCI Online Retail dataset](https://archive.ics.uci.edu/dataset/352/online+retail):
-transactions from a UK-based online retailer between 01/12/2010 and 09/12/2011.
-
-This project uses a simplified version with five columns:
-
-| Column | Description |
-|---|---|
-| CustomerID | Unique customer identifier |
-| InvoiceNo | Invoice number ('C' prefix = cancellation) |
-| AmountSpent | Line amount (negative = return) |
-| InvoiceDate | Transaction date and time |
-| Country | Customer's country |
-
-The dataset is not included in this repo because of its size. Download it and save it as
-`transaction_dataset.csv` in the project folder.
-
 ##  Limitations
 
 - Covers identified customers only; guest transactions (~25% of rows) are excluded
